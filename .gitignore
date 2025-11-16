@@ -1,0 +1,9 @@
+node_modules
+.DS_Store
+dist
+yarn.lock
+pnpm-lock.yaml
+package-lock.json
+.vscode
+.env
+.env.local
